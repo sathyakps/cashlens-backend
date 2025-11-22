@@ -1,0 +1,50 @@
+[
+  {
+    "code": "SBI",
+    "name": "SBI Card",
+    "logo": "/assets/banks/sbi.svg",
+    "networks": ["VISA", "MASTERCARD", "RUPAY", "AMEX"],
+    "ui_validations": {
+      "allowed_networks": ["VISA", "MASTERCARD", "RUPAY", "AMEX"],
+      "requires_statement_day": true,
+      "statement_source_preference": ["email", "app", "manual"]
+    },
+    "billing_cycle": {
+      "statement_day_policy": "fixed",
+      "due_date_offset_days": 18,
+      "clamp_end_of_month": true
+    },
+    "pdf_password_strategies": [
+      {
+        "id": "dob-ddmmyyyy",
+        "hint": "DOB in DDMMYYYY",
+        "inputs": ["user.dob"],
+        "derive": "concat(dd,mm,yyyy)"
+      }
+    ]
+  },
+  {
+    "code": "ICICI",
+    "name": "ICICI Bank",
+    "logo": "/assets/banks/icici.svg",
+    "networks": ["VISA", "MASTERCARD", "AMEX"],
+    "ui_validations": {
+      "allowed_networks": ["VISA", "MASTERCARD", "AMEX"],
+      "requires_statement_day": true,
+      "statement_source_preference": ["email", "app", "manual"]
+    },
+    "billing_cycle": {
+      "statement_day_policy": "fixed",
+      "due_date_offset_days": 18,
+      "clamp_end_of_month": true
+    },
+    "pdf_password_strategies": [
+      {
+        "id": "last6+dobddmm",
+        "hint": "Card last 6 + DOB (DDMM)",
+        "inputs": ["card.last6", "user.dob"],
+        "derive": "concat(card_last6,dd,mm)"
+      }
+    ]
+  }
+]
