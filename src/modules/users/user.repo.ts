@@ -19,10 +19,8 @@ class UserRepo {
 
 export const userRepo = new UserRepo();
 
-userRepo.upsert({
-  sub: '101235451968332167012',
-  email: '10db28@gmail.com',
-  name: 'sathya moorthy',
-  picture: 'https://lh3.googleusercontent.com/a/ACg8ocLPvAHMpo_nYh-2jEQUQ4mvHZO1_1_--xeT3-4j84wjUDuAtz8x=s96-c',
-  refresh_token: '1//0g3rE0azS58niCgYIARAAGBASNwF-L9IrYLZdgtbdffxRoM68GPneqwwbKj4_TIAwEpOtphsqL9vHgYIbEuNP0HXibTueV1-0EqU'
-});
+// userRepo.upsert({
+//   email: '10db28@gmail.com',
+//   name: 'sathya moorthy',
+//   picture: 'https://lh3.googleusercontent.com/a/ACg8ocLPvAHMpo_nYh-2jEQUQ4mvHZO1_1_--xeT3-4j84wjUDuAtz8x=s96-c',
+// });
