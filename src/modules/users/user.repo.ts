@@ -18,9 +18,3 @@ class UserRepo {
 }
 
 export const userRepo = new UserRepo();
-
-// userRepo.upsert({
-//   email: '10db28@gmail.com',
-//   name: 'sathya moorthy',
-//   picture: 'https://lh3.googleusercontent.com/a/ACg8ocLPvAHMpo_nYh-2jEQUQ4mvHZO1_1_--xeT3-4j84wjUDuAtz8x=s96-c',
-// });
